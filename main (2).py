@@ -1,0 +1,5 @@
+nombre = input("Nombre completo:fabian santiago cortes ortiz ")
+edad = int(input("Edad:16 "))
+estatura = float(input("Estatura en metros:1.74 "))
+peso = float(input("Peso en Kg:70 "))
+print(f"Resumen: {nombre}, {edad} años, {estatura} m, {peso} Kg")
